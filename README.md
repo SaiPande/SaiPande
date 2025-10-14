@@ -1,8 +1,8 @@
 <h1 align="center">Hi there, I'm Sai Pande 👋</h1>
 
 <p align="center">
-  <strong>Full-Stack Software Engineer | Backend · Frontend · Cloud · DevOps</strong><br/>
-  <em>Building scalable, user-centric, and cloud-native solutions with a focus on performance and design.</em>
+  <strong>Software Engineer | Full-Stack · Cloud · AI/ML · DevOps</strong><br/>
+<em>Designing intelligent, scalable systems that bridge backend, frontend, and cloud technologies.</em>
 </p>
 
 ---
@@ -31,9 +31,6 @@
 - 🧩 Always exploring intersections between **technology, learning, and accessibility**
 
 ---
-
-### ⚙️ Tech Stack
-
 ### ⚙️ Tech Stack
 
 | Category | Tools |
