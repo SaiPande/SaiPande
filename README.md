@@ -9,10 +9,17 @@
 
 ### 🌐 Connect With Me  
 <p align="center">
-  <a href="mailto:saipande@ufl.edu"><img src="https://img.shields.io/badge/Email-saipande%40ufl.edu-red?style=for-the-badge&logo=gmail"></a>
-  <a href="https://www.linkedin.com/in/sai-pande-b82216196"><img src="https://img.shields.io/badge/LinkedIn-Sai%20Pande-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://github.com/SaiPande"><img src="https://img.shields.io/badge/GitHub-SaiPande-black?style=for-the-badge&logo=github"></a>
+  <a href="mailto:saipande14@gmail.com">
+    <img src="https://img.shields.io/badge/Email-saipande14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/sai-pande-b82216196">
+    <img src="https://img.shields.io/badge/LinkedIn-SAI%20PANDE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/SaiPande">
+    <img src="https://img.shields.io/badge/GitHub-SaiPande-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
+
 
 ---
 
