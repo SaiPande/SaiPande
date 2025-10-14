@@ -10,13 +10,13 @@
 ### 🌐 Connect With Me  
 <p align="center">
   <a href="mailto:saipande14@gmail.com">
-    <img src="https://img.shields.io/badge/Email-saipande14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/sai-pande-b82216196">
-    <img src="https://img.shields.io/badge/LinkedIn-SAI%20PANDE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/SaiPande">
-    <img src="https://img.shields.io/badge/GitHub-SaiPande-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
